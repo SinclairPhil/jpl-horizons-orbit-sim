@@ -1,0 +1,10 @@
+! Astrometric-style rows only — NOT heliocentric; do not use for Sun-centered orbit plot.
+! For a correct demo use sample_mercury_heliocentric_vectors.txt
+$$SOE
+2025-Jan-01 00:00,*,*,281 15 44.0,-23 12 30.0,*,*,0.620000
+2025-Jan-08 00:00,*,*,285 20 10.0,-22 45 00.0,*,*,0.618000
+2025-Jan-15 00:00,*,*,289 30 05.0,-22 10 15.0,*,*,0.615000
+2025-Jan-22 00:00,*,*,293 45 20.0,-21 28 40.0,*,*,0.612000
+2025-Jan-29 00:00,*,*,298 05 00.0,-20 40 50.0,*,*,0.609000
+2025-Feb-05 00:00,*,*,302 30 15.0,-19 47 00.0,*,*,0.606000
+$$EOE
